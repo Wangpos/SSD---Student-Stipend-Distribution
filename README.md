@@ -1,1 +1,1 @@
-# SSD---Student-Stipend-Distribution
+# Capstone Project for SSD---Student-Stipend-Distribution
